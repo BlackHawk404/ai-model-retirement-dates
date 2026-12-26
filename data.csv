@@ -1,0 +1,66 @@
+vendor,model,shutdown_date,replacement,model_ids,note,vendor_source,kind
+GitHub Copilot,Gemini 3.7 Flash,2026-10-19,Latest Gemini Flash model,,,https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history,model
+GitHub Copilot,GPT-5 mini,2026-10-19,Latest GPT Luna model,,,https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history,model
+GitHub Copilot,GPT-5.4,2026-10-19,Latest GPT Sol model,,,https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history,model
+GitHub Copilot,GPT-5.4 mini,2026-10-19,Latest GPT Luna model,,,https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history,model
+GitHub Copilot,GPT-5.5,2026-10-19,Latest GPT Sol model,,,https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history,model
+Gemini API,Veo 3.1 previews and Gemini Omni Flash preview,2026-10-22,gemini-omni-1.2-flash,veo-3.1-generate-preview veo-3.1-fast-generate-preview veo-3.1-lite-generate-preview gemini-omni-flash-preview,,https://aistudio.google.com/docs/deprecations,model
+Gemini API,Deep Research Pro preview agent,2026-10-23,deep-research-preview-04-2026,deep-research-pro-preview-12-2025,,https://aistudio.google.com/docs/deprecations,feature
+OpenAI API,"GPT-3.5 Turbo, GPT-4, GPT-4 Turbo, o1, o1-pro, o3-mini, o4-mini and others",2026-10-23,"gpt-5.6-sol, gpt-5.6-terra or gpt-5.6-luna",gpt-3.5-turbo gpt-4 gpt-4-turbo gpt-4.1-nano gpt-4o-2024-05-13 gpt-image-1 o1 o1-pro o3-mini o4-mini,The replacement depends on the model; OpenAI's table lists one for each.,https://developers.openai.com/api/docs/deprecations,model
+Gemini API,Gemini Embedding 2 preview,2026-11-06,gemini-embedding-2,gemini-embedding-2-preview,Requests route to gemini-embedding-2.,https://aistudio.google.com/docs/deprecations,model
+GitHub Copilot,Claude Opus 4.8,2026-11-16,Latest Claude Opus model,,Stays available to individual subscribers on annual plans.,https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history,model
+GitHub Copilot,Claude Opus 5,2026-11-16,Latest Claude Opus model,,,https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history,model
+GitHub Copilot,GPT-5.6 Terra,2026-11-16,Latest GPT Terra model,,,https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history,model
+OpenAI API,Agent Builder,2026-11-30,Agents SDK or ChatGPT Workspace Agents,,,https://developers.openai.com/api/docs/deprecations,feature
+GitHub Copilot,Claude Opus 4.8 (fast mode) preview,2026-11-30,Latest Claude Opus model,,,https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history,model
+Claude API,Claude Sonnet 4.5,2026-11-30,claude-sonnet-5-5,claude-sonnet-4-5-20250929 claude-sonnet-4-5,Claude API date. Requests now return 404 not_found_error.,https://platform.claude.com/docs/en/about-claude/model-deprecations,model
+OpenAI API,Evals API and dashboard,2026-11-30,Promptfoo,,"Includes Datasets, the prompt optimizer and eval graders.",https://developers.openai.com/api/docs/deprecations,feature
+OpenAI API,Reusable prompts,2026-11-30,Move prompts into code,/v1/prompts,,https://developers.openai.com/api/docs/deprecations,feature
+Gemini API,Gemini 2.5 Flash,2026-12-01,gemini-3.5-flash-lite,gemini-2.5-flash,Requests route to Gemini 3.5 Flash-Lite at its rates.,https://aistudio.google.com/docs/deprecations,model
+Gemini API,Gemini 2.5 Pro,2026-12-01,gemini-3.8-flash,gemini-2.5-pro,Requests route to Gemini 3.8 Flash at its rates.,https://aistudio.google.com/docs/deprecations,model
+OpenAI API,"GPT Image 1 mini, GPT Image 1.5 and ChatGPT Image latest",2026-12-01,gpt-image-2.6-sunburst or gpt-image-2.6-flare,gpt-image-1-mini gpt-image-1.5 gpt-image-1.5-2025-12-16 chatgpt-image-latest,,https://developers.openai.com/api/docs/deprecations,model
+Gemini API,Gemini Omni 1.1 Flash,2026-12-10,gemini-omni-1.2-flash,gemini-omni-1.1-flash,Requests route to gemini-omni-1.2-flash.,https://aistudio.google.com/docs/deprecations,model
+OpenAI API,GPT-5,2026-12-11,gpt-6.2-sol,gpt-5 gpt-5-2025-08-07,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT-5 mini,2026-12-11,gpt-6.1-terra,gpt-5-mini gpt-5-mini-2025-08-07,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT-5 nano,2026-12-11,gpt-6-luna,gpt-5-nano gpt-5-nano-2025-08-07,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT-5 pro,2026-12-11,gpt-6.2-sol with reasoning.mode: pro,gpt-5-pro gpt-5-pro-2025-10-06,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,o3,2026-12-11,gpt-6.2-sol,o3 o3-2025-04-16,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,o3-pro,2026-12-11,gpt-6.2-sol with reasoning.mode: pro,o3-pro o3-pro-2025-06-10,,https://developers.openai.com/api/docs/deprecations,model
+GitHub Copilot,Claude Fable 5,2026-12-14,Claude Fable 5.2,,,https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december,model
+GitHub Copilot,Claude Haiku 4.5,2026-12-14,Claude Haiku 5.5,,Stays available to individual subscribers on annual plans.,https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december,model
+GitHub Copilot,Gemini 3.8 Flash,2026-12-14,Gemini 4 Hydrogen,,,https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december,model
+GitHub Copilot,Gemini 4 Argon,2026-12-14,Gemini 4 Carbon,,,https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december,model
+GitHub Copilot,Grok 4.6,2026-12-14,Grok 4.7,,,https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december,model
+Gemini API,Gemini 4 Argon,2026-12-15,gemini-4-carbon,gemini-4-argon,Requests route to Gemini 4 Carbon at Carbon rates.,https://aistudio.google.com/docs/deprecations,model
+Gemini API,Lyria RealTime and the Live Music API,2026-12-15,None.,lyria-realtime-exp,"Google offers no real-time replacement and will not reroute requests. The Live Music API shuts down with it. For music that is not real-time, Google points to lyria-3.5 and lyria-3-clip-preview.",https://aistudio.google.com/docs/deprecations,model
+OpenAI API,Self-serve fine-tuning API and dashboard,2026-12-15,See OpenAI's fine-tuning timeline.,,"The fine-tuning tab and API shut down, including job history, events and checkpoint lists, so save those first. Existing fine-tuned models keep working until their base model shuts down.",https://developers.openai.com/api/docs/deprecations,feature
+GitHub Copilot,Kimi K3,2026-12-18,Kimi K3.1 Pro,,,https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026,model
+GitHub Copilot,MAI-Code-1.1-Flash,2026-12-18,MAI Code 2 Flash,,,https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot,model
+OpenAI API,GPT-4o mini TTS,2027-01-06,gpt-realtime-2.1-mini,gpt-4o-mini-tts gpt-4o-mini-tts-2025-03-20 gpt-4o-mini-tts-2025-12-15,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,TTS-1 and TTS-1 HD,2027-01-06,gpt-realtime-2.1-mini,tts-1 tts-1-hd,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,"Fast and priority processing for GPT-5.2, GPT-5.4 and GPT-5.4 mini with EU data residency",2027-01-11,Standard processing (service_tier: default) or the GPT-6.2 family,,,https://developers.openai.com/api/docs/deprecations,feature
+OpenAI API,GPT-4.1,2027-01-14,gpt-6-luna,gpt-4.1 gpt-4.1-2025-04-14,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT-4.1 mini,2027-01-14,gpt-6-luna,gpt-4.1-mini gpt-4.1-mini-2025-04-14,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT-4o,2027-01-14,gpt-6-luna,gpt-4o gpt-4o-2024-08-06 gpt-4o-2024-11-20,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT-4o mini,2027-01-14,gpt-6-luna,gpt-4o-mini gpt-4o-mini-2024-07-18,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT Audio family,2027-01-20,gpt-audio-1.5,gpt-audio gpt-audio-2025-08-28 gpt-4o-audio gpt-audio-mini gpt-audio-mini-2025-12-15 gpt-4o-mini-audio,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT Realtime and GPT-4o Realtime,2027-01-20,gpt-realtime-2.1,gpt-realtime gpt-realtime-2025-08-28 gpt-4o-realtime,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT Realtime mini and GPT-4o mini Realtime,2027-01-20,gpt-realtime-2.1-mini,gpt-realtime-mini gpt-realtime-mini-2025-12-15 gpt-4o-mini-realtime,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT-4o mini Transcribe (March 2025 snapshot),2027-01-20,gpt-4o-mini-transcribe-2025-12-15,gpt-4o-mini-transcribe-2025-03-20,,https://developers.openai.com/api/docs/deprecations,model
+Claude API,Claude Opus 4.5,2027-01-22,claude-opus-5-5,claude-opus-4-5-20251101 claude-opus-4-5,Claude API date. Amazon Bedrock and Google-managed Google Cloud set their own dates.,https://platform.claude.com/docs/en/about-claude/model-deprecations,model
+Gemini API,Gemini 2.5 Flash and 2.5 Pro preview TTS,2027-01-30,gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts,gemini-2.5-flash-preview-tts gemini-2.5-pro-preview-tts,Google lists the earliest possible shutdown date and confirms the exact date in advance.,https://aistudio.google.com/docs/deprecations,model
+Gemini API,Gemini 3.1 Flash TTS preview,2027-01-30,gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts,gemini-3.1-flash-tts-preview,Google lists the earliest possible shutdown date and confirms the exact date in advance.,https://aistudio.google.com/docs/deprecations,model
+OpenAI API,GPT-5.5 Cyber preview,2027-02-01,The most capable cyber model available to you,gpt-5.5-cyber-preview,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT Image 2,2027-02-10,gpt-image-2.6-sunburst or gpt-image-2.6-flare,gpt-image-2 gpt-image-2-2026-04-21,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,Audio translations endpoint,2027-02-26,/v1/realtime/translations,/v1/audio/translations,,https://developers.openai.com/api/docs/deprecations,feature
+OpenAI API,Whisper and GPT-4o transcription models,2027-02-26,gpt-live-transcribe or gpt-transcribe,whisper-1 gpt-4o-transcribe gpt-4o-mini-transcribe gpt-4o-mini-transcribe-2025-12-15 gpt-4o-transcribe-diarize,,https://developers.openai.com/api/docs/deprecations,model
+Gemini API,Gemini 2.5 Flash Image,2027-03-15,gemini-3.1-flash-lite-image,gemini-2.5-flash-image,Google lists the earliest possible shutdown date and confirms the exact date in advance.,https://aistudio.google.com/docs/deprecations,model
+Gemini API,Gemini 2.5 Flash native audio preview,2027-03-31,gemini-live-1,gemini-2.5-flash-native-audio-preview-12-2025,Google lists the earliest possible shutdown date and confirms the exact date in advance.,https://aistudio.google.com/docs/deprecations,model
+OpenAI API,GPT-5.1,2027-04-01,gpt-6.2-sol,gpt-5.1 gpt-5.1-2025-11-13,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT-5.3 Codex,2027-04-01,gpt-6.2-sol,gpt-5.3-codex,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT-5.4 nano,2027-04-01,gpt-6-luna,gpt-5.4-nano gpt-5.4-nano-2026-03-17,,https://developers.openai.com/api/docs/deprecations,model
+Gemini API,Gemini 3.1 Flash-Lite,2027-05-07,gemini-3.5-flash-lite,gemini-3.1-flash-lite,Google lists the earliest possible shutdown date and confirms the exact date in advance.,https://aistudio.google.com/docs/deprecations,model
+OpenAI API,GPT Live 1,2027-06-01,gpt-live-1.1,gpt-live-1,,https://developers.openai.com/api/docs/deprecations,model
+OpenAI API,GPT Realtime 2,2027-06-01,gpt-realtime-2.1,gpt-realtime-2,,https://developers.openai.com/api/docs/deprecations,model
+Gemini API,Gemini Embedding 001,2028-05-14,gemini-embedding-2,gemini-embedding-001,Google lists the earliest possible shutdown date and confirms the exact date in advance.,https://aistudio.google.com/docs/deprecations,model
+# Source: SyntaxRadar AI model retirement calendar, https://syntaxradar.com/ai-model-retirements (CC BY 4.0). Checked 2026-12-21.

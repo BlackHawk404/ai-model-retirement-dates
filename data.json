@@ -1,0 +1,875 @@
+{
+  "name": "AI model retirement calendar",
+  "url": "https://syntaxradar.com/ai-model-retirements",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Source: SyntaxRadar AI model retirement calendar, https://syntaxradar.com/ai-model-retirements",
+  "checked": "2026-12-21",
+  "vendors": {
+    "anthropic": {
+      "name": "Anthropic",
+      "product": "Claude API",
+      "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "checked": "2026-12-21"
+    },
+    "openai": {
+      "name": "OpenAI",
+      "product": "OpenAI API",
+      "source": "https://developers.openai.com/api/docs/deprecations",
+      "checked": "2026-12-21"
+    },
+    "google": {
+      "name": "Google",
+      "product": "Gemini API",
+      "source": "https://aistudio.google.com/docs/deprecations",
+      "checked": "2026-12-21"
+    },
+    "github": {
+      "name": "GitHub",
+      "product": "GitHub Copilot",
+      "source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
+      "checked": "2026-12-21"
+    }
+  },
+  "items": [
+    {
+      "vendor": "anthropic",
+      "model": "Claude Opus 4.5",
+      "shutdown_date": "2027-01-22",
+      "replacement": "claude-opus-5-5",
+      "model_ids": [
+        "claude-opus-4-5-20251101",
+        "claude-opus-4-5"
+      ],
+      "note": "Claude API date. Amazon Bedrock and Google-managed Google Cloud set their own dates.",
+      "vendor_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/claude-opus-4-5-retirement-jan-22"
+    },
+    {
+      "vendor": "anthropic",
+      "model": "Claude Sonnet 4.5",
+      "shutdown_date": "2026-11-30",
+      "replacement": "claude-sonnet-5-5",
+      "model_ids": [
+        "claude-sonnet-4-5-20250929",
+        "claude-sonnet-4-5"
+      ],
+      "note": "Claude API date. Requests now return 404 not_found_error.",
+      "vendor_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/claude-sonnet-4-5-retirement-nov-30"
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-5",
+      "shutdown_date": "2026-12-11",
+      "replacement": "gpt-6.2-sol",
+      "model_ids": [
+        "gpt-5",
+        "gpt-5-2025-08-07"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/gpt-5-deprecation-dec-11-migration-table"
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-5 mini",
+      "shutdown_date": "2026-12-11",
+      "replacement": "gpt-6.1-terra",
+      "model_ids": [
+        "gpt-5-mini",
+        "gpt-5-mini-2025-08-07"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/gpt-5-deprecation-dec-11-migration-table"
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-5 nano",
+      "shutdown_date": "2026-12-11",
+      "replacement": "gpt-6-luna",
+      "model_ids": [
+        "gpt-5-nano",
+        "gpt-5-nano-2025-08-07"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/gpt-5-deprecation-dec-11-migration-table"
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-5 pro",
+      "shutdown_date": "2026-12-11",
+      "replacement": "gpt-6.2-sol with reasoning.mode: pro",
+      "model_ids": [
+        "gpt-5-pro",
+        "gpt-5-pro-2025-10-06"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/gpt-5-deprecation-dec-11-migration-table"
+    },
+    {
+      "vendor": "openai",
+      "model": "o3",
+      "shutdown_date": "2026-12-11",
+      "replacement": "gpt-6.2-sol",
+      "model_ids": [
+        "o3",
+        "o3-2025-04-16"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/gpt-5-deprecation-dec-11-migration-table"
+    },
+    {
+      "vendor": "openai",
+      "model": "o3-pro",
+      "shutdown_date": "2026-12-11",
+      "replacement": "gpt-6.2-sol with reasoning.mode: pro",
+      "model_ids": [
+        "o3-pro",
+        "o3-pro-2025-06-10"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/gpt-5-deprecation-dec-11-migration-table"
+    },
+    {
+      "vendor": "openai",
+      "model": "Self-serve fine-tuning API and dashboard",
+      "shutdown_date": "2026-12-15",
+      "replacement": "See OpenAI's fine-tuning timeline.",
+      "model_ids": [],
+      "note": "The fine-tuning tab and API shut down, including job history, events and checkpoint lists, so save those first. Existing fine-tuned models keep working until their base model shuts down.",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "feature",
+      "syntaxradar_story": "https://syntaxradar.com/radar/openai-fine-tuning-cutoff-december-15"
+    },
+    {
+      "vendor": "openai",
+      "model": "TTS-1 and TTS-1 HD",
+      "shutdown_date": "2027-01-06",
+      "replacement": "gpt-realtime-2.1-mini",
+      "model_ids": [
+        "tts-1",
+        "tts-1-hd"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-4o mini TTS",
+      "shutdown_date": "2027-01-06",
+      "replacement": "gpt-realtime-2.1-mini",
+      "model_ids": [
+        "gpt-4o-mini-tts",
+        "gpt-4o-mini-tts-2025-03-20",
+        "gpt-4o-mini-tts-2025-12-15"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "Fast and priority processing for GPT-5.2, GPT-5.4 and GPT-5.4 mini with EU data residency",
+      "shutdown_date": "2027-01-11",
+      "replacement": "Standard processing (service_tier: default) or the GPT-6.2 family",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "feature",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-4o",
+      "shutdown_date": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "model_ids": [
+        "gpt-4o",
+        "gpt-4o-2024-08-06",
+        "gpt-4o-2024-11-20"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-4o mini",
+      "shutdown_date": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "model_ids": [
+        "gpt-4o-mini",
+        "gpt-4o-mini-2024-07-18"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-4.1",
+      "shutdown_date": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "model_ids": [
+        "gpt-4.1",
+        "gpt-4.1-2025-04-14"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-4.1 mini",
+      "shutdown_date": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "model_ids": [
+        "gpt-4.1-mini",
+        "gpt-4.1-mini-2025-04-14"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT Realtime and GPT-4o Realtime",
+      "shutdown_date": "2027-01-20",
+      "replacement": "gpt-realtime-2.1",
+      "model_ids": [
+        "gpt-realtime",
+        "gpt-realtime-2025-08-28",
+        "gpt-4o-realtime"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT Realtime mini and GPT-4o mini Realtime",
+      "shutdown_date": "2027-01-20",
+      "replacement": "gpt-realtime-2.1-mini",
+      "model_ids": [
+        "gpt-realtime-mini",
+        "gpt-realtime-mini-2025-12-15",
+        "gpt-4o-mini-realtime"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT Audio family",
+      "shutdown_date": "2027-01-20",
+      "replacement": "gpt-audio-1.5",
+      "model_ids": [
+        "gpt-audio",
+        "gpt-audio-2025-08-28",
+        "gpt-4o-audio",
+        "gpt-audio-mini",
+        "gpt-audio-mini-2025-12-15",
+        "gpt-4o-mini-audio"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-4o mini Transcribe (March 2025 snapshot)",
+      "shutdown_date": "2027-01-20",
+      "replacement": "gpt-4o-mini-transcribe-2025-12-15",
+      "model_ids": [
+        "gpt-4o-mini-transcribe-2025-03-20"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-5.5 Cyber preview",
+      "shutdown_date": "2027-02-01",
+      "replacement": "The most capable cyber model available to you",
+      "model_ids": [
+        "gpt-5.5-cyber-preview"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT Image 2",
+      "shutdown_date": "2027-02-10",
+      "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+      "model_ids": [
+        "gpt-image-2",
+        "gpt-image-2-2026-04-21"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "Whisper and GPT-4o transcription models",
+      "shutdown_date": "2027-02-26",
+      "replacement": "gpt-live-transcribe or gpt-transcribe",
+      "model_ids": [
+        "whisper-1",
+        "gpt-4o-transcribe",
+        "gpt-4o-mini-transcribe",
+        "gpt-4o-mini-transcribe-2025-12-15",
+        "gpt-4o-transcribe-diarize"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "Audio translations endpoint",
+      "shutdown_date": "2027-02-26",
+      "replacement": "/v1/realtime/translations",
+      "model_ids": [
+        "/v1/audio/translations"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "feature",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-5.3 Codex",
+      "shutdown_date": "2027-04-01",
+      "replacement": "gpt-6.2-sol",
+      "model_ids": [
+        "gpt-5.3-codex"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-5.4 nano",
+      "shutdown_date": "2027-04-01",
+      "replacement": "gpt-6-luna",
+      "model_ids": [
+        "gpt-5.4-nano",
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-5.1",
+      "shutdown_date": "2027-04-01",
+      "replacement": "gpt-6.2-sol",
+      "model_ids": [
+        "gpt-5.1",
+        "gpt-5.1-2025-11-13"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT Realtime 2",
+      "shutdown_date": "2027-06-01",
+      "replacement": "gpt-realtime-2.1",
+      "model_ids": [
+        "gpt-realtime-2"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT Live 1",
+      "shutdown_date": "2027-06-01",
+      "replacement": "gpt-live-1.1",
+      "model_ids": [
+        "gpt-live-1"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT Image 1 mini, GPT Image 1.5 and ChatGPT Image latest",
+      "shutdown_date": "2026-12-01",
+      "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+      "model_ids": [
+        "gpt-image-1-mini",
+        "gpt-image-1.5",
+        "gpt-image-1.5-2025-12-16",
+        "chatgpt-image-latest"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "openai",
+      "model": "Agent Builder",
+      "shutdown_date": "2026-11-30",
+      "replacement": "Agents SDK or ChatGPT Workspace Agents",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "feature",
+      "syntaxradar_story": "https://syntaxradar.com/radar/openai-agent-builder-shutdown-november-30"
+    },
+    {
+      "vendor": "openai",
+      "model": "Reusable prompts",
+      "shutdown_date": "2026-11-30",
+      "replacement": "Move prompts into code",
+      "model_ids": [
+        "/v1/prompts"
+      ],
+      "note": "",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "feature",
+      "syntaxradar_story": "https://syntaxradar.com/radar/openai-agent-builder-shutdown-november-30"
+    },
+    {
+      "vendor": "openai",
+      "model": "Evals API and dashboard",
+      "shutdown_date": "2026-11-30",
+      "replacement": "Promptfoo",
+      "model_ids": [],
+      "note": "Includes Datasets, the prompt optimizer and eval graders.",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "feature",
+      "syntaxradar_story": "https://syntaxradar.com/radar/openai-agent-builder-shutdown-november-30"
+    },
+    {
+      "vendor": "openai",
+      "model": "GPT-3.5 Turbo, GPT-4, GPT-4 Turbo, o1, o1-pro, o3-mini, o4-mini and others",
+      "shutdown_date": "2026-10-23",
+      "replacement": "gpt-5.6-sol, gpt-5.6-terra or gpt-5.6-luna",
+      "model_ids": [
+        "gpt-3.5-turbo",
+        "gpt-4",
+        "gpt-4-turbo",
+        "gpt-4.1-nano",
+        "gpt-4o-2024-05-13",
+        "gpt-image-1",
+        "o1",
+        "o1-pro",
+        "o3-mini",
+        "o4-mini"
+      ],
+      "note": "The replacement depends on the model; OpenAI's table lists one for each.",
+      "vendor_source": "https://developers.openai.com/api/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini 4 Argon",
+      "shutdown_date": "2026-12-15",
+      "replacement": "gemini-4-carbon",
+      "model_ids": [
+        "gemini-4-argon"
+      ],
+      "note": "Requests route to Gemini 4 Carbon at Carbon rates.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/gemini-api-pricing-carbon-argon-dec-1"
+    },
+    {
+      "vendor": "google",
+      "model": "Lyria RealTime and the Live Music API",
+      "shutdown_date": "2026-12-15",
+      "replacement": "None.",
+      "model_ids": [
+        "lyria-realtime-exp"
+      ],
+      "note": "Google offers no real-time replacement and will not reroute requests. The Live Music API shuts down with it. For music that is not real-time, Google points to lyria-3.5 and lyria-3-clip-preview.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini 2.5 Flash and 2.5 Pro preview TTS",
+      "shutdown_date": "2027-01-30",
+      "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+      "model_ids": [
+        "gemini-2.5-flash-preview-tts",
+        "gemini-2.5-pro-preview-tts"
+      ],
+      "note": "Google lists the earliest possible shutdown date and confirms the exact date in advance.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini 3.1 Flash TTS preview",
+      "shutdown_date": "2027-01-30",
+      "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+      "model_ids": [
+        "gemini-3.1-flash-tts-preview"
+      ],
+      "note": "Google lists the earliest possible shutdown date and confirms the exact date in advance.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini 2.5 Flash Image",
+      "shutdown_date": "2027-03-15",
+      "replacement": "gemini-3.1-flash-lite-image",
+      "model_ids": [
+        "gemini-2.5-flash-image"
+      ],
+      "note": "Google lists the earliest possible shutdown date and confirms the exact date in advance.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini 2.5 Flash native audio preview",
+      "shutdown_date": "2027-03-31",
+      "replacement": "gemini-live-1",
+      "model_ids": [
+        "gemini-2.5-flash-native-audio-preview-12-2025"
+      ],
+      "note": "Google lists the earliest possible shutdown date and confirms the exact date in advance.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini 3.1 Flash-Lite",
+      "shutdown_date": "2027-05-07",
+      "replacement": "gemini-3.5-flash-lite",
+      "model_ids": [
+        "gemini-3.1-flash-lite"
+      ],
+      "note": "Google lists the earliest possible shutdown date and confirms the exact date in advance.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini Embedding 001",
+      "shutdown_date": "2028-05-14",
+      "replacement": "gemini-embedding-2",
+      "model_ids": [
+        "gemini-embedding-001"
+      ],
+      "note": "Google lists the earliest possible shutdown date and confirms the exact date in advance.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini Omni 1.1 Flash",
+      "shutdown_date": "2026-12-10",
+      "replacement": "gemini-omni-1.2-flash",
+      "model_ids": [
+        "gemini-omni-1.1-flash"
+      ],
+      "note": "Requests route to gemini-omni-1.2-flash.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini 2.5 Pro",
+      "shutdown_date": "2026-12-01",
+      "replacement": "gemini-3.8-flash",
+      "model_ids": [
+        "gemini-2.5-pro"
+      ],
+      "note": "Requests route to Gemini 3.8 Flash at its rates.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini 2.5 Flash",
+      "shutdown_date": "2026-12-01",
+      "replacement": "gemini-3.5-flash-lite",
+      "model_ids": [
+        "gemini-2.5-flash"
+      ],
+      "note": "Requests route to Gemini 3.5 Flash-Lite at its rates.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Gemini Embedding 2 preview",
+      "shutdown_date": "2026-11-06",
+      "replacement": "gemini-embedding-2",
+      "model_ids": [
+        "gemini-embedding-2-preview"
+      ],
+      "note": "Requests route to gemini-embedding-2.",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Deep Research Pro preview agent",
+      "shutdown_date": "2026-10-23",
+      "replacement": "deep-research-preview-04-2026",
+      "model_ids": [
+        "deep-research-pro-preview-12-2025"
+      ],
+      "note": "",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "feature",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "google",
+      "model": "Veo 3.1 previews and Gemini Omni Flash preview",
+      "shutdown_date": "2026-10-22",
+      "replacement": "gemini-omni-1.2-flash",
+      "model_ids": [
+        "veo-3.1-generate-preview",
+        "veo-3.1-fast-generate-preview",
+        "veo-3.1-lite-generate-preview",
+        "gemini-omni-flash-preview"
+      ],
+      "note": "",
+      "vendor_source": "https://aistudio.google.com/docs/deprecations",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "github",
+      "model": "Claude Fable 5",
+      "shutdown_date": "2026-12-14",
+      "replacement": "Claude Fable 5.2",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/github-copilot-models-retire-december-14"
+    },
+    {
+      "vendor": "github",
+      "model": "Claude Haiku 4.5",
+      "shutdown_date": "2026-12-14",
+      "replacement": "Claude Haiku 5.5",
+      "model_ids": [],
+      "note": "Stays available to individual subscribers on annual plans.",
+      "vendor_source": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/github-copilot-models-retire-december-14"
+    },
+    {
+      "vendor": "github",
+      "model": "Gemini 3.8 Flash",
+      "shutdown_date": "2026-12-14",
+      "replacement": "Gemini 4 Hydrogen",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/github-copilot-models-retire-december-14"
+    },
+    {
+      "vendor": "github",
+      "model": "Gemini 4 Argon",
+      "shutdown_date": "2026-12-14",
+      "replacement": "Gemini 4 Carbon",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/github-copilot-models-retire-december-14"
+    },
+    {
+      "vendor": "github",
+      "model": "Grok 4.6",
+      "shutdown_date": "2026-12-14",
+      "replacement": "Grok 4.7",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/github-copilot-models-retire-december-14"
+    },
+    {
+      "vendor": "github",
+      "model": "Kimi K3",
+      "shutdown_date": "2026-12-18",
+      "replacement": "Kimi K3.1 Pro",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/github-copilot-models-retire-december-14"
+    },
+    {
+      "vendor": "github",
+      "model": "MAI-Code-1.1-Flash",
+      "shutdown_date": "2026-12-18",
+      "replacement": "MAI Code 2 Flash",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot",
+      "kind": "model",
+      "syntaxradar_story": "https://syntaxradar.com/radar/mai-code-2-copilot-plans-price-dec-18-retirement"
+    },
+    {
+      "vendor": "github",
+      "model": "Claude Opus 4.8 (fast mode) preview",
+      "shutdown_date": "2026-11-30",
+      "replacement": "Latest Claude Opus model",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "github",
+      "model": "Claude Opus 4.8",
+      "shutdown_date": "2026-11-16",
+      "replacement": "Latest Claude Opus model",
+      "model_ids": [],
+      "note": "Stays available to individual subscribers on annual plans.",
+      "vendor_source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "github",
+      "model": "Claude Opus 5",
+      "shutdown_date": "2026-11-16",
+      "replacement": "Latest Claude Opus model",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "github",
+      "model": "GPT-5.6 Terra",
+      "shutdown_date": "2026-11-16",
+      "replacement": "Latest GPT Terra model",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "github",
+      "model": "Gemini 3.7 Flash",
+      "shutdown_date": "2026-10-19",
+      "replacement": "Latest Gemini Flash model",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "github",
+      "model": "GPT-5 mini",
+      "shutdown_date": "2026-10-19",
+      "replacement": "Latest GPT Luna model",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "github",
+      "model": "GPT-5.4",
+      "shutdown_date": "2026-10-19",
+      "replacement": "Latest GPT Sol model",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "github",
+      "model": "GPT-5.4 mini",
+      "shutdown_date": "2026-10-19",
+      "replacement": "Latest GPT Luna model",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
+      "kind": "model",
+      "syntaxradar_story": ""
+    },
+    {
+      "vendor": "github",
+      "model": "GPT-5.5",
+      "shutdown_date": "2026-10-19",
+      "replacement": "Latest GPT Sol model",
+      "model_ids": [],
+      "note": "",
+      "vendor_source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
+      "kind": "model",
+      "syntaxradar_story": ""
+    }
+  ]
+}

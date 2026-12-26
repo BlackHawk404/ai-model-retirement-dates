@@ -1,0 +1,647 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SyntaxRadar//AI model retirements//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:AI model retirements (SyntaxRadar)
+X-WR-CALDESC:Announced shutdown dates for Claude\, OpenAI\, Gemini API and GitHub Copilot models
+BEGIN:VEVENT
+UID:anthropic-claude-opus-4-5-2027-01-22@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Claude Opus 4.5 retires
+DESCRIPTION:Replacement: claude-opus-5-5. Vendor page: https://platform.claude.com/docs/en/about-claude/model-deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anthropic-claude-sonnet-4-5-2026-11-30@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Claude Sonnet 4.5 retires
+DESCRIPTION:Replacement: claude-sonnet-5-5. Vendor page: https://platform.claude.com/docs/en/about-claude/model-deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-5-2026-12-11@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:GPT-5 retires
+DESCRIPTION:Replacement: gpt-6.2-sol. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-5-mini-2026-12-11@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:GPT-5 mini retires
+DESCRIPTION:Replacement: gpt-6.1-terra. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-5-nano-2026-12-11@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:GPT-5 nano retires
+DESCRIPTION:Replacement: gpt-6-luna. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-5-pro-2026-12-11@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:GPT-5 pro retires
+DESCRIPTION:Replacement: gpt-6.2-sol with reasoning.mode: pro. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-o3-2026-12-11@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:o3 retires
+DESCRIPTION:Replacement: gpt-6.2-sol. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-o3-pro-2026-12-11@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:o3-pro retires
+DESCRIPTION:Replacement: gpt-6.2-sol with reasoning.mode: pro. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-self-serve-fine-tuning-api-and-dashboard-2026-12-15@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Self-serve fine-tuning API and dashboard retires
+DESCRIPTION:Replacement: See OpenAI's fine-tuning timeline.. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-tts-1-and-tts-1-hd-2027-01-06@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:TTS-1 and TTS-1 HD retires
+DESCRIPTION:Replacement: gpt-realtime-2.1-mini. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-4o-mini-tts-2027-01-06@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:GPT-4o mini TTS retires
+DESCRIPTION:Replacement: gpt-realtime-2.1-mini. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-fast-and-priority-processing-for-gpt-5-2-gpt-5-4-and-gpt-5-4-mini-with-eu-data-residency-2027-01-11@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Fast and priority processing for GPT-5.2\, GPT-5.4 and GPT-5.4 mini with EU data residency retires
+DESCRIPTION:Replacement: Standard processing (service_tier: default) or the GPT-6.2 family. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-4o-2027-01-14@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:GPT-4o retires
+DESCRIPTION:Replacement: gpt-6-luna. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-4o-mini-2027-01-14@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:GPT-4o mini retires
+DESCRIPTION:Replacement: gpt-6-luna. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-4-1-2027-01-14@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:GPT-4.1 retires
+DESCRIPTION:Replacement: gpt-6-luna. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-4-1-mini-2027-01-14@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:GPT-4.1 mini retires
+DESCRIPTION:Replacement: gpt-6-luna. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-realtime-and-gpt-4o-realtime-2027-01-20@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:GPT Realtime and GPT-4o Realtime retires
+DESCRIPTION:Replacement: gpt-realtime-2.1. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-realtime-mini-and-gpt-4o-mini-realtime-2027-01-20@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:GPT Realtime mini and GPT-4o mini Realtime retires
+DESCRIPTION:Replacement: gpt-realtime-2.1-mini. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-audio-family-2027-01-20@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:GPT Audio family retires
+DESCRIPTION:Replacement: gpt-audio-1.5. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-4o-mini-transcribe-march-2025-snapshot-2027-01-20@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:GPT-4o mini Transcribe (March 2025 snapshot) retires
+DESCRIPTION:Replacement: gpt-4o-mini-transcribe-2025-12-15. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-5-5-cyber-preview-2027-02-01@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:GPT-5.5 Cyber preview retires
+DESCRIPTION:Replacement: The most capable cyber model available to you. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-image-2-2027-02-10@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:GPT Image 2 retires
+DESCRIPTION:Replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-whisper-and-gpt-4o-transcription-models-2027-02-26@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Whisper and GPT-4o transcription models retires
+DESCRIPTION:Replacement: gpt-live-transcribe or gpt-transcribe. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-audio-translations-endpoint-2027-02-26@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Audio translations endpoint retires
+DESCRIPTION:Replacement: /v1/realtime/translations. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-5-3-codex-2027-04-01@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:GPT-5.3 Codex retires
+DESCRIPTION:Replacement: gpt-6.2-sol. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-5-4-nano-2027-04-01@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:GPT-5.4 nano retires
+DESCRIPTION:Replacement: gpt-6-luna. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-5-1-2027-04-01@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:GPT-5.1 retires
+DESCRIPTION:Replacement: gpt-6.2-sol. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-realtime-2-2027-06-01@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:GPT Realtime 2 retires
+DESCRIPTION:Replacement: gpt-realtime-2.1. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-live-1-2027-06-01@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:GPT Live 1 retires
+DESCRIPTION:Replacement: gpt-live-1.1. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-image-1-mini-gpt-image-1-5-and-chatgpt-image-latest-2026-12-01@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:GPT Image 1 mini\, GPT Image 1.5 and ChatGPT Image latest retires
+DESCRIPTION:Replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-agent-builder-2026-11-30@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Agent Builder retires
+DESCRIPTION:Replacement: Agents SDK or ChatGPT Workspace Agents. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-reusable-prompts-2026-11-30@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Reusable prompts retires
+DESCRIPTION:Replacement: Move prompts into code. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-evals-api-and-dashboard-2026-11-30@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Evals API and dashboard retires
+DESCRIPTION:Replacement: Promptfoo. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-3-5-turbo-gpt-4-gpt-4-turbo-o1-o1-pro-o3-mini-o4-mini-and-others-2026-10-23@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:GPT-3.5 Turbo\, GPT-4\, GPT-4 Turbo\, o1\, o1-pro\, o3-mini\, o4-mini and others retires
+DESCRIPTION:Replacement: gpt-5.6-sol\, gpt-5.6-terra or gpt-5.6-luna. Vendor page: https://developers.openai.com/api/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-4-argon-2026-12-15@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Gemini 4 Argon retires
+DESCRIPTION:Replacement: gemini-4-carbon. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-lyria-realtime-and-the-live-music-api-2026-12-15@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Lyria RealTime and the Live Music API retires
+DESCRIPTION:Replacement: None.. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-2-5-flash-and-2-5-pro-preview-tts-2027-01-30@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Gemini 2.5 Flash and 2.5 Pro preview TTS retires
+DESCRIPTION:Replacement: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-3-1-flash-tts-preview-2027-01-30@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Gemini 3.1 Flash TTS preview retires
+DESCRIPTION:Replacement: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-2-5-flash-image-2027-03-15@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Gemini 2.5 Flash Image retires
+DESCRIPTION:Replacement: gemini-3.1-flash-lite-image. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-2-5-flash-native-audio-preview-2027-03-31@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Gemini 2.5 Flash native audio preview retires
+DESCRIPTION:Replacement: gemini-live-1. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-3-1-flash-lite-2027-05-07@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Gemini 3.1 Flash-Lite retires
+DESCRIPTION:Replacement: gemini-3.5-flash-lite. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-embedding-001-2028-05-14@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Gemini Embedding 001 retires
+DESCRIPTION:Replacement: gemini-embedding-2. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-omni-1-1-flash-2026-12-10@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Gemini Omni 1.1 Flash retires
+DESCRIPTION:Replacement: gemini-omni-1.2-flash. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-2-5-pro-2026-12-01@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Gemini 2.5 Pro retires
+DESCRIPTION:Replacement: gemini-3.8-flash. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-2-5-flash-2026-12-01@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Gemini 2.5 Flash retires
+DESCRIPTION:Replacement: gemini-3.5-flash-lite. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-gemini-embedding-2-preview-2026-11-06@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Gemini Embedding 2 preview retires
+DESCRIPTION:Replacement: gemini-embedding-2. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-deep-research-pro-preview-agent-2026-10-23@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Deep Research Pro preview agent retires
+DESCRIPTION:Replacement: deep-research-preview-04-2026. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-veo-3-1-previews-and-gemini-omni-flash-preview-2026-10-22@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Veo 3.1 previews and Gemini Omni Flash preview retires
+DESCRIPTION:Replacement: gemini-omni-1.2-flash. Vendor page: https://aistudio.google.com/docs/deprecations. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-claude-fable-5-2026-12-14@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Claude Fable 5 retires
+DESCRIPTION:Replacement: Claude Fable 5.2. Vendor page: https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-claude-haiku-4-5-2026-12-14@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Claude Haiku 4.5 retires
+DESCRIPTION:Replacement: Claude Haiku 5.5. Vendor page: https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-gemini-3-8-flash-2026-12-14@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Gemini 3.8 Flash retires
+DESCRIPTION:Replacement: Gemini 4 Hydrogen. Vendor page: https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-gemini-4-argon-2026-12-14@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Gemini 4 Argon retires
+DESCRIPTION:Replacement: Gemini 4 Carbon. Vendor page: https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-grok-4-6-2026-12-14@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Grok 4.6 retires
+DESCRIPTION:Replacement: Grok 4.7. Vendor page: https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-kimi-k3-2026-12-18@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Kimi K3 retires
+DESCRIPTION:Replacement: Kimi K3.1 Pro. Vendor page: https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-mai-code-1-1-flash-2026-12-18@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:MAI-Code-1.1-Flash retires
+DESCRIPTION:Replacement: MAI Code 2 Flash. Vendor page: https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-claude-opus-4-8-fast-mode-preview-2026-11-30@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Claude Opus 4.8 (fast mode) preview retires
+DESCRIPTION:Replacement: Latest Claude Opus model. Vendor page: https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-claude-opus-4-8-2026-11-16@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Claude Opus 4.8 retires
+DESCRIPTION:Replacement: Latest Claude Opus model. Vendor page: https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-claude-opus-5-2026-11-16@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Claude Opus 5 retires
+DESCRIPTION:Replacement: Latest Claude Opus model. Vendor page: https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-gpt-5-6-terra-2026-11-16@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:GPT-5.6 Terra retires
+DESCRIPTION:Replacement: Latest GPT Terra model. Vendor page: https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-gemini-3-7-flash-2026-10-19@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Gemini 3.7 Flash retires
+DESCRIPTION:Replacement: Latest Gemini Flash model. Vendor page: https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-gpt-5-mini-2026-10-19@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:GPT-5 mini retires
+DESCRIPTION:Replacement: Latest GPT Luna model. Vendor page: https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-gpt-5-4-2026-10-19@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:GPT-5.4 retires
+DESCRIPTION:Replacement: Latest GPT Sol model. Vendor page: https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-gpt-5-4-mini-2026-10-19@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:GPT-5.4 mini retires
+DESCRIPTION:Replacement: Latest GPT Luna model. Vendor page: https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-gpt-5-5-2026-10-19@syntaxradar.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:GPT-5.5 retires
+DESCRIPTION:Replacement: Latest GPT Sol model. Vendor page: https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history. More: https://syntaxradar.com/ai-model-retirements
+URL:https://syntaxradar.com/ai-model-retirements
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
