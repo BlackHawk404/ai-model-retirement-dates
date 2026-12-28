@@ -3,31 +3,31 @@
   "url": "https://syntaxradar.com/ai-model-retirements",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Source: SyntaxRadar AI model retirement calendar, https://syntaxradar.com/ai-model-retirements",
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "vendors": {
     "anthropic": {
       "name": "Anthropic",
       "product": "Claude API",
       "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     "openai": {
       "name": "OpenAI",
       "product": "OpenAI API",
       "source": "https://developers.openai.com/api/docs/deprecations",
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     "google": {
       "name": "Google",
       "product": "Gemini API",
       "source": "https://aistudio.google.com/docs/deprecations",
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     "github": {
       "name": "GitHub",
       "product": "GitHub Copilot",
       "source": "https://docs.github.com/en/copilot/reference/ai-models/supported-models#model-retirement-history",
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     }
   },
   "items": [
@@ -35,12 +35,12 @@
       "vendor": "anthropic",
       "model": "Claude Opus 4.5",
       "shutdown_date": "2027-01-22",
-      "replacement": "claude-opus-5-5",
+      "replacement": "claude-opus-5-6 or claude-opus-5-5",
       "model_ids": [
         "claude-opus-4-5-20251101",
         "claude-opus-4-5"
       ],
-      "note": "Claude API date. Amazon Bedrock and Google-managed Google Cloud set their own dates.",
+      "note": "Claude API date. Amazon Bedrock and Google-managed Google Cloud set their own dates. Anthropic points to Opus 5.6 first, and to Opus 5.5 if you can't meet the 5.6 data retention requirement.",
       "vendor_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "kind": "model",
       "syntaxradar_story": "https://syntaxradar.com/radar/claude-opus-4-5-retirement-jan-22"
@@ -49,7 +49,7 @@
       "vendor": "anthropic",
       "model": "Claude Sonnet 4.5",
       "shutdown_date": "2026-11-30",
-      "replacement": "claude-sonnet-5-5",
+      "replacement": "claude-sonnet-5-6",
       "model_ids": [
         "claude-sonnet-4-5-20250929",
         "claude-sonnet-4-5"
@@ -147,9 +147,9 @@
       "vendor": "openai",
       "model": "Self-serve fine-tuning API and dashboard",
       "shutdown_date": "2026-12-15",
-      "replacement": "See OpenAI's fine-tuning timeline.",
+      "replacement": "Use existing models and manage checkpoint access",
       "model_ids": [],
-      "note": "The fine-tuning tab and API shut down, including job history, events and checkpoint lists, so save those first. Existing fine-tuned models keep working until their base model shuts down.",
+      "note": "The fine-tuning tab and API have shut down, and job history is no longer available. Existing fine-tuned models keep working until their base model shuts down.",
       "vendor_source": "https://developers.openai.com/api/docs/deprecations",
       "kind": "feature",
       "syntaxradar_story": "https://syntaxradar.com/radar/openai-fine-tuning-cutoff-december-15"
@@ -530,7 +530,7 @@
       "model_ids": [
         "lyria-realtime-exp"
       ],
-      "note": "Google offers no real-time replacement and will not reroute requests. The Live Music API shuts down with it. For music that is not real-time, Google points to lyria-3.5 and lyria-3-clip-preview.",
+      "note": "Google offers no real-time replacement and does not reroute requests. The Live Music API shut down with it. For music that is not real-time, Google points to lyria-4, lyria-3.5 and lyria-3-clip-preview.",
       "vendor_source": "https://aistudio.google.com/docs/deprecations",
       "kind": "model",
       "syntaxradar_story": ""
